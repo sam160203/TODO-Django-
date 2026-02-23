@@ -32,10 +32,10 @@ This project demonstrates CRUD operations, Django ORM usage, template rendering,
 (Add your screenshots inside a folder named `screenshots`)
 
 ### Home Page
-![Home Screenshot](screenshots/home.png)
+![Home Screenshot](screenshots/homepage.png)
 
 ### Edit Page
-![Edit Screenshot](screenshots/edit.png)
+![Edit Screenshot](screenshots/editpage.png)
 
 ---
 
