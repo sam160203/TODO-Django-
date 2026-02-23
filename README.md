@@ -42,7 +42,7 @@ This project demonstrates CRUD operations, Django ORM usage, template rendering,
 ## ⚙ Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/django-todo-app.git
+git clone https://github.com/sam160203/TODO-Django-Project.git
 cd django-todo-app
 pip install -r requirements.txt
 python manage.py migrate
